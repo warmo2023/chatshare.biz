@@ -80,7 +80,7 @@ https://chatshare.xyz/
 
 如上述激活码领取完点此获取：
 
-http://h5ma.cn/ngi
+https://chatshare.ren/
 
 如果有需要激活码可联系V：caicats 购买获取 添加请备注来意购买
 
@@ -100,7 +100,9 @@ https://doc-chatshare.apifox.cn/
 获取ChatShare订阅、最新动态，请关注caicats团队旗下"人工智能使用指南"官方微信公众号！
 
 如果使用发现卡顿也可以使用我们的浏览器插件进行优化：
+
 [ChatShare更新：edge浏览器插件上线，内置官方激活码渠道!](fcai.me/edge)
+
 [ChatShare更新：谷歌浏览器插件上线，内置官方激活码渠道!](fcai.me/google)
 
 
